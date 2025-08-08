@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kahve İçelim mi?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="default-bg">
+  <canvas id="canvas" class="hidden"></canvas>
+
+  <div class="container" id="soru-alani">
+    <h1 class="soru-baslik">Kahve içelim mi?</h1>
+    <button id="btn-evet">Evet</button>
+    <button id="btn-hayir">Hayır</button>
+  </div>
+
+  <div class="cevap-alani hidden" id="cevap-alani">
+    <h2 id="cevap-mesaj">Toparlan gidiyoruz o zaman! ;)</h2>
+    <img src="pedro.gif" alt="Pedro GIF" onerror="this.onerror=null; this.src='https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmE0ZWM4ZWI4YWRkNjIzYTYwZDc5NzViNmY3NTEzODRhOWFhYTgxZCZjdD1n/Cmr1OMJ2FN0B2/giphy.gif';">
+  </div>
+
+  <audio id="audio" src="pedro_ses.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
